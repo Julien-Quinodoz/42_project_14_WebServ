@@ -1,9 +1,28 @@
-# WebServ - Serveur HTTP en C++
+# WebServ ![42 Badge](https://github.com/Julien-Quinodoz/42-project-badges/blob/main/badges/webservm.png)</a>
+
+# Projet école 42 — création d'un Serveur HTTP en C++ 98
+
+## Collaboration
+Réalisé en collaboration avec **[Rodrigo Tari Carderera](https://github.com/Rodrigotari1)**
+
 
 ## 📋 Description
 
 **WebServ** est un serveur HTTP complet implémenté en C++98, développé dans le cadre du projet 42. Ce projet permet de comprendre en profondeur le fonctionnement des serveurs web modernes en recréant les mécanismes fondamentaux d'un serveur HTTP.
+---
+## 🎯 Objectifs pédagogiques
 
+Ce projet permet de maîtriser :
+
+✅ **Programmation système** : Sockets, processus, pipes  
+✅ **Réseau** : Protocole HTTP, TCP/IP  
+✅ **Architecture logicielle** : Séparation des couches, design modulaire  
+✅ **Parsing** : Machines à états, validation de syntaxe  
+✅ **Gestion de configuration** : Parsing de fichiers, validation  
+✅ **Gestion d'erreurs** : Codes HTTP, pages d'erreur personnalisées  
+✅ **Performance** : I/O non-bloquant, multiplexage  
+
+---
 Le serveur supporte :
 - ✅ Méthodes HTTP : GET, POST, DELETE
 - ✅ Gestion de plusieurs serveurs virtuels (virtual hosts)
@@ -644,20 +663,4 @@ Projet développé dans le cadre de l'école 42 Lausanne.
 Ce projet est un projet pédagogique de l'école 42.
 
 ---
-
-## 🎯 Objectifs pédagogiques atteints
-
-Ce projet permet de maîtriser :
-
-✅ **Programmation système** : Sockets, processus, pipes  
-✅ **Réseau** : Protocole HTTP, TCP/IP  
-✅ **Architecture logicielle** : Séparation des couches, design modulaire  
-✅ **Parsing** : Machines à états, validation de syntaxe  
-✅ **Gestion de configuration** : Parsing de fichiers, validation  
-✅ **Gestion d'erreurs** : Codes HTTP, pages d'erreur personnalisées  
-✅ **Performance** : I/O non-bloquant, multiplexage  
-
----
-
-**Bon développement ! 🚀**
 
